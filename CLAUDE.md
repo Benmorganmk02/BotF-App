@@ -1,4 +1,7 @@
-# BotF App — project rules
+# BotF-App (OLD Zite export) — project rules
+
+> **This repo is not the live BotF.** The real BotF is the **`Balance-of-the-Force`** repo (Vite + Supabase, on Vercel).
+> Only work here if the user explicitly asks for this old copy.
 
 ## Identity
 - **BotF** is a **Star Wars** character builder (the "BoTF Character Sheet").
