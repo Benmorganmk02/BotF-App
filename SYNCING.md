@@ -35,6 +35,3 @@ Nothing is lost; your phone just won't see that work until then.
 - Finish and merge (or push) on one device before you start on the other.
 - If you get a conflict anyway, don't force-push. Ask Claude to help merge it.
 
-## Zite
-This app was built in Zite and synced to GitHub. If you still edit it in Zite, treat Zite as a third "device":
-let one Zite sync finish and pull it before you change code elsewhere, so the two don't overwrite each other.

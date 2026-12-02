@@ -3,7 +3,7 @@
 ## Identity
 - **BotF** is a **Star Wars** character builder (the "BoTF Character Sheet").
 - Star Wars content (the Force, Jedi/Sith, species, factions, ships, lore) is expected here.
-- This app was built in **Zite** (Fillout) and synced to GitHub. There is no `package.json` in this repo.
+- It was originally built in Zite, but Zite is **no longer used**. GitHub is the only source. There is no `package.json` in this repo.
 
 ## Separation from BotV (very important)
 - **BotV** (`BotF-Generic-APP`, "Blades of the Valorous") is a **separate app** set in the owner's own original fantasy world.
